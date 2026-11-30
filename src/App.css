@@ -125,9 +125,13 @@ body {
 }
 
 #root {
+  width: 100%;
   max-inline-size: none;
   margin: 0;
   padding: 0;
+  border: 0;
+  display: block;
+  min-block-size: 0;
   text-align: left;
 }
 
