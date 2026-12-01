@@ -1,5 +1,5 @@
 /**
- * Cocina Artesana: single-page site for a craft kitchen in Zamboanga City.
+ * Cocina de Zamboanga: single-page site for a craft kitchen in Zamboanga City.
  *
  * The page is a short story, told in this order:
  *   Hero (square photo) > Values > Flavors (photo cards) > Signature dishes >
@@ -45,7 +45,7 @@ const pastelPhoto = "/images/pastel.png";
  */
 
 const SITE = Object.freeze({
-  name: "Cocina Artesana",
+  name: "Cocina de Zamboanga",
   city: "Zamboanga City",
   country: "Philippines",
   greeting: "Bienvenidos",
@@ -55,10 +55,10 @@ const SITE = Object.freeze({
     { href: "#story", label: "Our story" },
   ],
   contact: [
-    { id: "phone", label: "Phone", value: "[YOUR PHONE NUMBER]", href: (v) => `tel:${v.replace(/[^\d+]/g, "")}` },
-    { id: "facebook", label: "Facebook", value: "[YOUR FACEBOOK PAGE]", href: (v) => v },
-    { id: "address", label: "Kitchen", value: "[YOUR ADDRESS], Zamboanga City" },
-    { id: "hours", label: "Hours", value: "[YOUR OPENING HOURS]" },
+  { id: "phone", label: "Phone", value: "09648152628", href: (v) => `tel:${v.replace(/[^\d+]/g, "")}` },
+  { id: "facebook", label: "Facebook", value: "Kristine Mae Regidor", href: () => "https://www.facebook.com/knknkyoti" },
+  { id: "address", label: "Kitchen", value: "Zamboanga City" },
+  { id: "hours", label: "Hours", value: "Mon - Sun 11am - 8pm" },
   ],
 });
 
@@ -568,10 +568,7 @@ function Story() {
             {SITE.name} is a craft kitchen that cooks the food of {SITE.city} the way it is meant to
             taste. We work in small batches so each order gets our full attention.
           </p>
-          <p className="story__text">
-            [Add your story here: who you are, how you started, and what makes your recipes yours.]
-          </p>
-          <p className="story__sign">[YOUR NAME], [YOUR ROLE]</p>
+          
         </Reveal>
       </div>
     </section>
